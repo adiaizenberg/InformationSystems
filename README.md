@@ -1,2 +1,2 @@
-# FITTAU
-Fitness Studio Management System
+# InformationSystems
+Test repository for Information Systems course
